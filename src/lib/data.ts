@@ -7,23 +7,37 @@ export const personalInfo: PersonalInfo = {
   email: 'thefast490@gmail.com',
   linkedin: 'https://linkedin.com/in/rishabh-hedaoo-0503bb1b9',
   github: 'https://github.com/Rishabh044',
-  summary: `Data Engineer with Databricks Data Engineer Associate Certification.
-    Currently building scalable data pipelines, LLM gateway systems, and RAG applications at Overstand Labs.
-    IIT BHU graduate proficient in SQL, Python, Power BI, and modern data stack.
-    Passionate about transforming data into actionable insights.`
+  summary: `Data Analytics Specialist at Uber with a Databricks Data Engineer Associate Certification.
+    Building and owning data pipelines for the Data Infra and Strategy team.
+    Previously built LLM Gateway systems and RAG applications at Overstand Labs (YC W25).
+    IIT BHU graduate proficient in SQL, Python, PySpark, and the modern data stack.`
 }
 
 export const experiences: Experience[] = [
   {
-    company: 'Overstand Labs (YC W25)',
-    role: 'Software Engineer',
-    duration: 'Feb 2025 - Present',
+    company: 'Uber',
+    role: 'Data Analytics Specialist 3',
+    duration: 'Mar 2026 - Present',
     location: 'Pune, India',
-    description: 'Building scalable data pipelines and LLM gateway systems at a YC-backed startup.',
+    description: 'Owning data pipelines for the Data Infra and Strategy team at Uber.',
     highlights: [
-      'Developing production-grade RAG applications',
-      'Building ETL optimization systems',
-      'Working on LLM gateway infrastructure'
+      'Own and maintain data pipelines for the Data Infra and Strategy team, applying ETL best practices to ensure accurate, reliable, and query-ready data across downstream tables',
+      'Translate business logic changes into data model and SQL updates, managing scope and delivery through JIRA to keep pipeline changes traceable and low-risk',
+      'Partner with cross-functional stakeholders to align on data warehousing and reporting requirements, ensuring pipeline design supports analytics and query performance needs'
+    ]
+  },
+  {
+    company: 'Overstand Labs (YC W25)',
+    role: 'Software Engineer - Data',
+    duration: 'Feb 2025 - Feb 2026',
+    location: 'Pune, India',
+    description: 'Built LLM infrastructure and data pipelines at a YC-backed startup.',
+    highlights: [
+      'Developed Overstand LLM Gateway with semi-persistent caching, rules-based classification, and ensemble LLM processing, improving inference accuracy and reducing costs',
+      'Built a RAG-based conversational backend using thread summaries, user, and account context from Palantir Foundry, delivering dynamic, context-aware insights',
+      'Developed scalable ingestion and transformation pipelines in Foundry, unifying data from diverse sources for downstream analysis',
+      'Created a locally cached embeddings library, reducing LLM compute costs by 27% across Foundry pipelines',
+      'Automated daily Slack insights with a scheduled bot powered by insights generated and managed in Foundry'
     ]
   },
   {
