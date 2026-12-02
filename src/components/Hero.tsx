@@ -59,8 +59,8 @@ export default function Hero() {
             transition={{ delay: 0.6 }}
             className="text-gray-400 text-base md:text-lg max-w-2xl mx-auto mb-8 px-4"
           >
-            Building scalable data pipelines, LLM gateway systems, and production-ready RAG applications.
-            IIT BHU graduate passionate about transforming data into actionable insights.
+            Data Analytics Specialist at Uber, owning pipelines for the Data Infra and Strategy team.
+            Previously built LLM Gateway systems and RAG applications at Overstand Labs (YC W25).
           </motion.p>
 
           <motion.div
@@ -77,7 +77,7 @@ export default function Hero() {
               Get In Touch
             </a>
             <a
-              href="/resume.pdf"
+              href="/Rishabh_Resume.pdf"
               target="_blank"
               className="flex items-center gap-2 border border-white/20 hover:border-white/40 text-white px-6 py-3 rounded-lg transition-all duration-200 font-medium hover:bg-white/5"
             >
